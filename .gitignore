@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+node_modules/
+# Built by node build.mjs
+dist/
+image-prompts.html
+# Design files and working notes, kept off the public repo
+brand/
+content/existing-site-content.md
+content/photo-credits.md

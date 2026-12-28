@@ -1,0 +1,9 @@
+{
+  "name": "mahipal-foodagro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs --clean",
+    "preview": "node build.mjs"
+  }
+}
